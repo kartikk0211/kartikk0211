@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi, I'm Kartik Singh
 
-<!--
-**kartikk0211/kartikk0211** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build software with Python and web technologies, and I’m pursuing cybersecurity. I’m interested in secure application development and practical defensive security.
 
-Here are some ideas to get you started:
+## Selected Projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- [**EduSense AI**](https://github.com/kartikk0211/edusense-ai) — A local-first Python app for classroom analytics. Its public demo uses generated scenarios, and its documentation explains privacy boundaries, limitations, and tests.
+- [**Niko Desktop Companion**](https://github.com/kartikk0211/niko-desktop-companion) — A Python and Electron desktop companion with a browser interface, voice features, and local or optional hosted AI. Its README covers setup and data flows.
+
+## Technical Skills
+
+Python · HTML · CSS · JavaScript
+
+## Career Focus
+
+Cybersecurity internships, secure application development, and defensive security.
